@@ -172,6 +172,7 @@ pwa:
     deny_paths:
       # - "/example"  # URLs match `<SITE_URL>/example/*` will not be cached by the PWA
       - "/ADsP-CBT" # 같은 도메인의 별도 사이트. 블로그 캐시에서 제외
+      - "/ChukPass" # 같은 도메인의 별도 사이트. 블로그 캐시에서 제외
 
 paginate: 10
 
